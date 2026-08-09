@@ -157,7 +157,7 @@ Each project becomes a **written case study** — not just a thing that exists o
 
 - **Star this repo** so others can find it
 - **Fork it** and track your own 90 days with the checklist
-- **[Subscribe to Zero to SOC](YOUR_CHANNEL_LINK)** — no fluff, just what gets you hired
+- **[Subscribe to Zero to SOC](https://www.youtube.com/@ZeroToSOCOfficial)** — no fluff, just what gets you hired
 
 ---
 
