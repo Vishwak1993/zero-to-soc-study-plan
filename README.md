@@ -9,7 +9,7 @@
 
 The complete, free roadmap from **zero experience → interview-ready SOC analyst** in 12 weeks: three certifications that actually move hiring managers, plus two portfolio projects that prove you can do the job.
 
-📥 **[Download the styled PDF version](./zero-to-soc-90-day-study-plan.pdf)** · 🎥 **[Watch the video](YOUR_VIDEO_LINK)** · 📺 **[Subscribe to Zero to SOC](YOUR_CHANNEL_LINK)**
+📥 **[Download the styled PDF version](./zero-to-soc-90-day-study-plan.pdf)** · 🎥 **[Watch the video](https://youtube.com/shorts/qtslKGi9its?feature=share)** · 📺 **[Subscribe to Zero to SOC](https://www.youtube.com/@ZeroToSOCOfficial)**
 
 ---
 
